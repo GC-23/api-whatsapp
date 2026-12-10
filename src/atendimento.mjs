@@ -15,6 +15,6 @@ export function atender(state = {}, input = '') {
     if(!['1','2'].includes(text)) return {state,reply:'Escolha 1 Particular ou 2 Convênio.'};
     return {state:{step:'procedimento',tipo:text==='1'?'particular':'convenio'},reply:'Qual procedimento deseja agendar?'};
   }
-  if(state.step === 'procedimento' && text) return {state:{...state,step:'integracao',procedimento:text},reply:'A consulta de profissionais e horários depende da integração com o Clinicorp. Nenhuma consulta foi agendada.',action:'AVAILABILITY_REQUIRED'};
+  if(state.step === 'procedimento' && text) return {state:{...state,step:'integracao',procedimento:text},reply:'A consulta de profissionais e horários depende da integração autorizada da clínica (Clinicorp ou Agenda Pro). Nenhuma consulta foi agendada.',action:'AVAILABILITY_REQUIRED'};
   return {state,reply:'Digite MENU para reiniciar ou ATENDENTE para solicitar ajuda.'};
 }
