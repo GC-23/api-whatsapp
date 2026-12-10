@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {atender} from '../src/atendimento.mjs';
-test('agendamento não confirma sem Clinicorp',()=>{
+test('agendamento não confirma sem integração autorizada',()=>{
  let r=atender({},'oi');
  r=atender(r.state,'1');
  r=atender(r.state,'2');
