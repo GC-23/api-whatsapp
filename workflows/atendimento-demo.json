@@ -1,0 +1,46 @@
+{
+  "name": "Atendimento odontológico — demonstração local",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{json:{modo:'simulacao',mensagem:'Olá! Sou a assistente virtual. Como posso ajudar? 1 Agendar | 2 Confirmar | 3 Remarcar | 4 Cancelar | 5 Informações | 6 Financeiro | 7 Atendente',agendamento_real:false}}];"
+      },
+      "id": "menu",
+      "name": "Menu de teste",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Menu de teste",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
