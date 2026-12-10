@@ -1,0 +1,2 @@
+# OpenAI
+Crie uma chave de projeto em https://platform.openai.com/api-keys e configure cobrança da API separadamente do ChatGPT. No n8n, crie uma credencial OpenAI, adicione o nó OpenAI e selecione um modelo disponível. Use prompts/recepcionista.md como instrução de sistema e somente texto administrativo minimizado como entrada. Valide a intenção retornada antes de executar qualquer ação. Não envie identificadores ou dados clínicos. Configure limites de uso e fallback humano. A integração ainda não foi testada com uma chave real.
